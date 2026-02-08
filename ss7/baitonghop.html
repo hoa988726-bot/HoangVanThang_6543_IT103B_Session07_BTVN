@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let player = [];
+        let goals = [];
+
+        function addplayer (name, goals){
+            player.push(name);
+            goals.push(goals);
+            console.log(`da them ${name} thamh cong`);
+        }
+
+        function showSquad (){
+            if(player.length === 0){
+                console.log("Danh sach trong");
+                return;
+            }
+
+            console.log("Danh sach cau thu");
+            for(let i = 0; i < player.length; i++){
+                console.log(` ${i + 1}. ${player[i]} - ${goals[i]} ban`);
+            }
+            
+        }
+
+        const getTotalGoals = function () {
+            let total 
+        }
+    </script>
+</body>
+</html>

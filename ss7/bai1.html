@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let playerIds = [];
+        let playerPositions = [];
+
+        let n = +prompt("Có bao nhiêu cầu thủ cần nhập vào đội bóng?");
+
+        for(let i = 0; i < n; i++){
+            let id;
+            do{
+                id = prompt("nhap ma cau thu" + (i+1));
+            } while (playerIds.includes(id));
+
+            let choice;
+            let positions;
+
+            do {
+                choice = parseInt{
+                    prompt(
+                        "chon vi tri:\n" +
+                        "1. thu mon\n" + 
+                        "2. hau ve\n" + 
+                        "3. tien ve\n" +
+                        "4. tien dao\n"
+                    )
+                };
+            } while(choice < 1 || choice > 4);
+        }
+
+    </script>
+</body>
+</html>
